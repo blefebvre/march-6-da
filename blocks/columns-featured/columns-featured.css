@@ -1,10 +1,15 @@
+/* Columns Featured - Image + article meta side by side */
 .columns-featured > div {
   display: flex;
   flex-direction: column;
+  gap: var(--space-lg);
 }
 
 .columns-featured img {
   width: 100%;
+  border-radius: var(--radius-card);
+  object-fit: cover;
+  display: block;
 }
 
 .columns-featured > div > div {
@@ -17,6 +22,16 @@
 
 .columns-featured > div > .columns-featured-img-col img {
   display: block;
+}
+
+/* Text column styling */
+.columns-featured > div > div:not(.columns-featured-img-col) h2 {
+  margin-top: var(--space-md);
+}
+
+.columns-featured > div > div:not(.columns-featured-img-col) p {
+  color: var(--text-color-muted);
+  font-size: var(--body-font-size-m);
 }
 
 @media (width >= 900px) {

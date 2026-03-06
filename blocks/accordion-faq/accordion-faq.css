@@ -1,33 +1,48 @@
+/* Accordion FAQ - Expandable FAQ items */
+.accordion-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .accordion-faq details {
-  border: 1px solid #dadada;
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  overflow: hidden;
 }
 
 /* stylelint-disable-next-line no-descending-specificity */
 .accordion-faq details + details {
-  margin-top: 24px;
+  margin-top: 0;
 }
 
 .accordion-faq details p {
-  margin-bottom: 0.8em;
+  margin-bottom: 0;
 }
 
 .accordion-faq details summary {
   position: relative;
-  padding: 0 16px;
-  padding-right: 46px;
+  padding: 24px 56px 24px 32px;
   cursor: pointer;
   list-style: none;
-  overflow: auto;
-  transition: background-color 0.2s;
+  overflow: visible;
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-l);
+  font-weight: 600;
+  line-height: 1.4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color var(--transition-fast);
 }
 
 .accordion-faq details[open] summary {
-  background-color: var(--light-color);
+  background-color: transparent;
 }
 
 .accordion-faq details summary:focus,
 .accordion-faq details summary:hover {
-  background-color: var(--light-color);
+  background-color: var(--color-gray-light);
 }
 
 .accordion-faq details summary::-webkit-details-marker {
@@ -38,13 +53,13 @@
   content: '';
   position: absolute;
   top: 50%;
-  right: 18px;
+  right: 24px;
   transform: translateY(-50%) rotate(135deg);
-  width: 6px;
-  height: 6px;
+  width: 8px;
+  height: 8px;
   border: 2px solid;
   border-width: 2px 2px 0 0;
-  transition: transform 0.2s;
+  transition: transform var(--transition-fast);
 }
 
 .accordion-faq details[open] summary::after {
@@ -52,10 +67,13 @@
 }
 
 .accordion-faq details .accordion-faq-item-body {
-  padding: 0 16px;
+  padding: 0 32px 32px;
+  font-size: var(--body-font-size-m);
+  line-height: 1.7;
+  color: #404040;
 }
 
 .accordion-faq details[open] .accordion-faq-item-body {
-  border-top: 1px solid #dadada;
-  background-color: var(--background-color);
+  border-top: none;
+  background-color: transparent;
 }

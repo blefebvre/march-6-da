@@ -1,19 +1,23 @@
+/* Cards Article - Article card grid with image, tag, title */
 .cards-article > ul {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(257px, 1fr));
-  gap: 24px;
+  grid-template-columns: 1fr;
+  gap: 16px;
 }
 
 .cards-article > ul > li {
-  border: 1px solid #dadada;
+  border: 1px solid #e8e8e8;
+  border-radius: var(--radius-card);
   background-color: var(--background-color);
+  overflow: hidden;
+  transition: box-shadow var(--transition-normal);
 }
 
-.cards-article .cards-article-card-body {
-  margin: 16px;
+.cards-article > ul > li:hover {
+  box-shadow: var(--shadow-card);
 }
 
 .cards-article .cards-article-card-image {
@@ -22,6 +26,47 @@
 
 .cards-article > ul > li img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
+  border-radius: 0;
+}
+
+.cards-article .cards-article-card-body {
+  padding: 24px;
+}
+
+.cards-article .cards-article-card-body p:first-child {
+  font-size: var(--body-font-size-s);
+  font-weight: 600;
+  color: var(--text-color-muted);
+  margin-bottom: var(--space-xs);
+}
+
+.cards-article .cards-article-card-body h3 {
+  color: var(--text-color);
+  margin-top: var(--space-xs);
+  margin-bottom: var(--space-sm);
+}
+
+.cards-article .cards-article-card-body a:any-link {
+  font-size: var(--body-font-size-m);
+  font-weight: 600;
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.cards-article .cards-article-card-body a:hover {
+  text-decoration: underline;
+}
+
+@media (width >= 600px) {
+  .cards-article > ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (width >= 900px) {
+  .cards-article > ul {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
