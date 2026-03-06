@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "url": "https://www.wknd-trendsetters.site/",
+  "path": "index",
+  "timestamp": "2026-03-06T14:08:08.543Z",
+  "title": "WKND Trendsetters - Fresh Looks, Bold Stories, Real Life",
+  "template": "homepage",
+  "blocks": [
+    "hero-banner",
+    "columns-featured",
+    "cards-gallery",
+    "tabs-testimonial",
+    "cards-article",
+    "cards-article",
+    "cards-article",
+    "cards-article",
+    "accordion-faq",
+    "hero-cta"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.wknd-trendsetters.site/"
+      ],
+      "description": "Homepage template for WKND Trendsetters site",
+      "blocks": [
+        {
+          "name": "hero-banner",
+          "instances": ["header.section.secondary-section"]
+        },
+        {
+          "name": "columns-featured",
+          "instances": [".grid-layout.tablet-1-column.grid-gap-lg"]
+        },
+        {
+          "name": "cards-gallery",
+          "instances": [".grid-layout.desktop-4-column.tablet-2-column-1.mobile-portrait-1-column.grid-gap-sm"]
+        },
+        {
+          "name": "tabs-testimonial",
+          "instances": [".tabs-wrapper"]
+        },
+        {
+          "name": "cards-article",
+          "instances": [".article-card.card-link"]
+        },
+        {
+          "name": "accordion-faq",
+          "instances": [".faq-list"]
+        },
+        {
+          "name": "hero-cta",
+          "instances": ["section.section.inverse-section .utility-position-relative"]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero",
+          "selector": "header.section.secondary-section",
+          "style": null,
+          "blocks": ["hero-banner"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Featured Story",
+          "selector": "main > section.section:nth-of-type(1)",
+          "style": null,
+          "blocks": ["columns-featured"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Photo Gallery",
+          "selector": "main > section.section.secondary-section:nth-of-type(1)",
+          "style": "secondary",
+          "blocks": ["cards-gallery"],
+          "defaultContent": [".utility-text-align-center h2", ".utility-text-align-center .paragraph-lg"]
+        },
+        {
+          "id": "section-4",
+          "name": "Testimonials",
+          "selector": "main > section.section:has(.tabs-wrapper)",
+          "style": null,
+          "blocks": ["tabs-testimonial"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Latest Articles",
+          "selector": "main > section.section.secondary-section:nth-of-type(2)",
+          "style": "secondary",
+          "blocks": ["cards-article"],
+          "defaultContent": [".utility-text-align-center h2", ".utility-text-align-center .paragraph-lg"]
+        },
+        {
+          "id": "section-6",
+          "name": "FAQ",
+          "selector": "main > section.section:has(.faq-list)",
+          "style": null,
+          "blocks": ["accordion-faq"],
+          "defaultContent": ["h2.h2-heading", "p.subheading"]
+        },
+        {
+          "id": "section-7",
+          "name": "CTA Banner",
+          "selector": "section.section.inverse-section",
+          "style": null,
+          "blocks": ["hero-cta"],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}
